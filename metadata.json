@@ -1,0 +1,6 @@
+{
+  "name": "Rhino MD - Medical Coding Sign-Off & Productivity",
+  "description": "Medical coding department sign-off sheet, daily productivity tracker, denial management analytics, user and practice performance reporting for Rhino MD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
